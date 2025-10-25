@@ -1,0 +1,62 @@
+<?xml version="1.0" encoding="utf-8"?>
+<android.support.constraint.ConstraintLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    tools:context=".ZonasActivity">
+
+    <Button
+        android:id="@+id/buttonOeste"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="8dp"
+        android:text="Oeste"
+        app:layout_constraintEnd_toEndOf="@+id/buttonLeste"
+        app:layout_constraintStart_toStartOf="@+id/buttonLeste"
+        app:layout_constraintTop_toBottomOf="@+id/buttonLeste"
+        android:onClick="listaOeste"/>
+
+    <Button
+        android:id="@+id/buttonLeste"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="8dp"
+        android:text="Leste"
+        app:layout_constraintEnd_toEndOf="@+id/buttonSul"
+        app:layout_constraintStart_toStartOf="@+id/buttonSul"
+        app:layout_constraintTop_toBottomOf="@+id/buttonSul"
+        android:onClick="listaLeste"/>
+
+    <Button
+        android:id="@+id/buttonNorte"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="8dp"
+        android:text="Norte"
+        app:layout_constraintTop_toBottomOf="@+id/textView3"
+        tools:layout_editor_absoluteX="33dp"
+        android:onClick="listaNorte"/>
+
+    <Button
+        android:id="@+id/buttonSul"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="8dp"
+        android:text="Sul"
+        app:layout_constraintEnd_toEndOf="@+id/buttonNorte"
+        app:layout_constraintStart_toStartOf="@+id/buttonNorte"
+        app:layout_constraintTop_toBottomOf="@+id/buttonNorte"
+        android:onClick="listaSul"/>
+
+    <TextView
+        android:id="@+id/textView3"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginStart="8dp"
+        android:layout_marginTop="8dp"
+        android:text="Escolha sua Zona:"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toTopOf="parent"
+        android:textStyle="bold"/>
+</android.support.constraint.ConstraintLayout>
